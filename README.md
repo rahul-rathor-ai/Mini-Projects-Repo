@@ -24,16 +24,3 @@ A menu-driven console banking application that simulates basic account operation
 
 A multi-user chatroom simulation built completely using Object-Oriented Programming principles.
 • Key Concepts: Classes and objects (users, message, chatroom), class methods (@classmethod), user registration, joining/leaving rooms, and per-user chat history tracking.
-
-🛠️ Tech Stack
-
-• Language: Python 3
-• Built-in Modules: random
-
-▶️ How to Run
-
-1. Clone the repository and open MINI_PROJECTS.py.
-2. Uncomment the project section you want to run (since all four projects are stored in a single file).
-3. Run the script in your terminal:bash
-python MINI_PROJECTS.py
-Use code with caution.
