@@ -32,7 +32,7 @@
 #                 print("you lose ! try again")
                 
     
-' number: " guessing game gpt version😜'
+' number: " guessing game "😜'
 # import random
 # secret_num = random.randint(1, 20)//6
 # attempts = 0
@@ -55,7 +55,7 @@
 #      print("You found the number: in", attempts, "attempts.")
      
 
-
+"PYTHON BANKING SYSTEM USING FUNCTIONS"
 # print("           ==========WELCOME TO PYTHON BANKING SYSTEM===============         ")
 # balance=10000
 # name=input("enter your name : ")
